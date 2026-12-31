@@ -63,6 +63,7 @@ payload['downloads'].update({f:read(f) for f in ['lean-toolchain','lean-checks.j
                              'Formal.md',*(name+'.lean' for name in proof['modules'])]})
 doc=read('template.html').replace('/*DATA_HERE*/',json.dumps(payload,ensure_ascii=False,separators=(',',':')).replace('</','<\\/'))
 doc=doc.replace('/*RANK_CSS*/',read('ranking.css')).replace('/*RANK_JS*/',read('ranking.js'))
+doc=doc.replace('/*SITE_CSS*/',read('site.css')).replace('/*SITE_JS*/',read('site.js'))
 assert '/*DATA_HERE*/' not in doc and 'undefined<' not in doc
 (P/'index.html').write_text(doc,encoding='utf8')
 print(f'{len(records)} unique sources. Offline dashboard {len(doc.encode())} bytes.')

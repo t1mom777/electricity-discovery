@@ -6,6 +6,7 @@ function rankView(id){
  const list=cfg[kind], roles=[...new Set(list.map(r=>r.role))].sort();
  const short=['Evidence','Bench','Cost','Safety','Market','Scale','Novelty','Value','Test'];
  const state=rankStates[kind]??={profile:0,w:profiles[0].weights.slice(),role:'',sort:'',term:'',open:''};
+ if(roles.includes(id))Object.assign(state,{role:id,profile:0,w:profiles[0].weights.slice(),sort:'',term:'',open:''});
  const options=(arr)=>arr.map(([key,label])=>'<option value="'+key+'">'+esc(label)+'</option>').join('');
  const segmented=(label,a)=>'<div class="r-segment" role="group" aria-label="'+label+'">'+a.join('')+'</div>';
  const lists=segmented('Ranked list',['phenomena','hypotheses'].map((k,i)=>
@@ -18,7 +19,7 @@ function rankView(id){
  const filename=proposals?'hypothesis-rankings.csv':'rankings.csv';
  $('#page').innerHTML=head('Decision tool &nbsp; / &nbsp; Nine criteria','Rank the options',
     'Choose a goal, then compare entries that do the same job. Scores express engineering priorities. They do not measure efficiency or the chance of discovery.')+
-    '<div class="bar r-list">'+lists+'<button class="link" id="r-jump">Show results ↓</button><button class="link" id="r-help">How scoring works ↓</button></div>'+
+    '<div class="bar r-list">'+lists+'<button class="link" id="r-jump">Show results</button><button class="link" id="r-help">How scoring works</button></div>'+
     '<section class="box r-pane"><div class="bar">'+presets+'<button class="link" id="r-reset">Reset all</button></div>'+
     '<p class="r-note" id="r-note"></p>'+
     '<details id="r-custom"><summary>Adjust weights <span id="r-total" class="mono"></span></summary>'+

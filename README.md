@@ -3,11 +3,15 @@
 **30 December 2026 · Research and simulation report · No new hardware measurements**
 
 <!-- repository-guide -->
+**[Open the public website](https://electricity-discovery.t1m0m.chatgpt.site/)** · [Explore the atlas](https://electricity-discovery.t1m0m.chatgpt.site/#atlas) · [Adjust the rankings](https://electricity-discovery.t1m0m.chatgpt.site/#rank) · [Run a simulation](https://electricity-discovery.t1m0m.chatgpt.site/#models) · [Bench experiments](https://electricity-discovery.t1m0m.chatgpt.site/#bench)
+
+The ChatGPT Site works in a browser without an account. Use the search icon or Ctrl / ⌘ K to find a phenomenon, proposal, simulation, experiment or reference. The interactive diagram on the homepage traces the direction of the electric field around two ideal point charges. Line spacing is illustrative.
+
 What could distinguish two devices with identical voltage and current at their terminals? This investigation compares 60 electrical phenomena and implementations, proposes 10 falsifiable hypotheses and tests engineering predictions in nine numerical sweeps.
 
 **[Download the complete research package](https://github.com/t1mom777/electricity-discovery/archive/refs/heads/main.zip)** · [View the four main plots](predictions.png)
 
-Extract the ZIP and open **index.html** in a browser. The interactive dashboard runs offline without installing Python. To get just the dashboard, open [index.html](index.html) on GitHub and select **Download raw file**.
+For offline use, extract the ZIP and open **index.html** in a browser. The interactive dashboard runs offline without installing Python. To get just the dashboard, open [index.html](index.html) on GitHub and select **Download raw file**.
 
 | Explore | Research files |
 | --- | --- |
@@ -18,9 +22,14 @@ Extract the ZIP and open **index.html** in a browser. The interactive dashboard 
 | Lean 4 proofs | [Proof guide](Formal.md) · [Thermal](Thermal.lean) · [Motion](Motion.lean) · [Transport](Transport.lean) · [Signals](Signals.lean) |
 | Verification | [Run the checker](check_lean.py) · [Theorem inventory and audit](lean-checks.json) |
 | Bench protocols | [Thermal sleeve](e01.md) · [Coil emulator](e02.md) · [Rinse tubing](e03.md) |
+| Website source | [HTML and chart controls](template.html) · [Field diagram and search](site.js) · [Responsive styles](site.css) · [Rankings](ranking.js) · [Build](build.py) |
 | Reproduction | [Simulations](simulate.py) · [Trace replay](replay.py) · [Synthetic input](example-cycle.csv) · [Numerical results](results.json) |
 
 The proposed designs have not been tested on hardware. Prior-art searches do not establish patent novelty.
+
+## Website build
+
+Run `python build.py` with the dependencies in requirements.txt to create **index.html**. Serve the single file on any static server or open it locally. It contains the data, CSS, scripts and report. The ChatGPT Site serves the same file. Publishing a new version is separate from a GitHub push.
 
 ## Findings
 <!-- end-repository-guide -->

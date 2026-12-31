@@ -13,7 +13,7 @@ Write q = ω². Let g be the source conductance, k the loaded conductance throug
 
 For positive parameters at positive frequency both denominators are strictly positive. Lean checks the identity N(a)D(b) − N(b)D(a) = g²(b−a) M(q), where
 
-**M(q) = 2k(g² + gk + x²q)(y²q − ab) − k²[g² + (x² + 2xy)q](a+b).**
+**M(q) = 2k(g² + gk + x²q)(y²q − ab) − k²[g² + (x² + 2xy)q] × (a+b).**
 
 Thus a positive M favours the sleeve. For g = 2, k = 147/200, x = 12, y = 108, a = 3/100 and b = 35/100 in SI units, Lean reduces this expression to
 

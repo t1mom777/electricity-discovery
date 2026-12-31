@@ -1,6 +1,11 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Electricity beyond AC &amp; DC · Research notebook</title>
+<title>Electricity beyond AC &amp; DC · Field Notes</title>
+<meta name="description" content="Explore 60 electrical phenomena, compare energy technologies, adjust nine simulations and investigate ten testable hypotheses.">
+<meta name="theme-color" content="#092636">
+<meta property="og:title" content="Electricity beyond AC and DC">
+<meta property="og:description" content="A field guide to unusual electrical phenomena with rankings, interactive models and evidence.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23092636'/%3E%3Cpath d='M3 16h4m4-6v12m5-18v24m5-19v14m4-7h4' stroke='%2368e8c1' stroke-width='2'/%3E%3C/svg%3E">
 <style>
 :root{--ink:#132f36;--sub:#51666b;--teal:#006d61;--line:#d9e1df;--paper:#f3f5f2;--amber:#af4c21;--night:#102d33;--mono:Consolas,"SFMono-Regular",monospace}
 *{box-sizing:border-box}html{scroll-padding:22px}body{margin:0;color:var(--ink);background:var(--paper);font:15px/1.55 "Segoe UI",Arial,sans-serif}button,input,select{font:inherit;color:inherit;max-width:100%}button,select,summary{cursor:pointer}button{background:none;border:0;padding:0;text-align:left}a{color:var(--teal);text-underline-offset:3px}a:hover,button.link:hover{text-decoration-thickness:2px}button:focus-visible,summary:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid #da8e31;outline-offset:3px}svg{display:block}button{transition:background .15s,color .15s}h1,h2,h3,h4,p{margin:0}h1,h2,h3,h4{line-height:1.18;letter-spacing:-.025em}h1{font-size:clamp(32px,3.2vw,50px);font-weight:630;letter-spacing:-.045em}h2{font-size:24px;font-weight:620}h3{font-size:19px;font-weight:620}strong{font-weight:650}p{color:var(--sub)}small,.small{font-size:13px;color:var(--sub)}.mono,.eyebrow{font:12px/1.45 var(--mono);letter-spacing:.035em}.eyebrow{color:var(--teal);font-weight:650;text-transform:uppercase;letter-spacing:.1em}.flex,.bar,.row{display:flex;align-items:center;gap:12px}.bar{justify-content:space-between;flex-wrap:wrap}.wrap{flex-wrap:wrap}.btn,.input,select{border:1px solid #ced9d6;border-radius:7px;background:white;padding:9px 13px;font-size:14px}.btn{display:inline-flex;gap:8px;align-items:center;justify-content:center;font-weight:600;text-decoration:none;line-height:1.45}.btn:hover,.choice:hover{background:#e8f1ee}.btn.primary{background:var(--teal);border-color:var(--teal);color:white}.primary:hover{background:#005146}.link{color:var(--teal);font-weight:600;text-decoration:underline;text-underline-offset:4px}.input{min-width:0;flex:1}.icon{width:19px;height:19px;flex-shrink:0;stroke:currentColor;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
@@ -11,9 +16,35 @@ aside{position:fixed;left:0;top:0;bottom:0;width:222px;background:var(--night);c
 @media(max-width:560px){main{padding:0 13px 35px}.grid2,.grid3{grid-template-columns:minmax(0,1fr)}.topline .mono{font-size:10px}.topline{gap:5px}.heading{margin:0 2px 19px}h1{font-size:32px}.box{padding:15px}.tablebox{padding:0}.graphcard h2{font-size:21px}.readouts{gap:6px;grid-template-columns:repeat(2,minmax(0,1fr))}.readouts b{font-size:17px}.readouts small{font-size:11px}.prose{font-size:15px}.prose h1{font-size:25px}.stack details{padding:0}.tools .input{flex:1 0 100%}.stack summary{gap:10px}.input,select{font-size:16px}.legend{gap:3px 12px}.chartunit{font-size:11px}.btn{font-size:13px}.chartmore{gap:9px}.topline .btn svg{display:none}aside{padding:12px 16px}nav a{font-size:13px;padding:9px 4px;gap:6px}nav span{font-size:10px}.atlas{min-width:580px}.tablebox .tools{padding:13px}.atlas td,.atlas th{padding:10px}.pair{gap:12px}.graphcard .bar{gap:5px}.quiet{font-size:12px}}
 @media print{aside,.topline,.btn,.options,.xslider,.tools,.link{display:none}main{margin:0;padding:0}.scroll,.prose pre{overflow:visible;white-space:pre-wrap}.box{border:none;padding:0}body{background:white;font-size:11pt}.hero,.split{display:block}h1,h2,h3{break-after:avoid}tr,.figure,.equation{break-inside:avoid}.cardlead svg{max-height:110px}.ref{break-inside:avoid}}
 /*RANK_CSS*/
+/*SITE_CSS*/
 </style></head><body>
-<aside><div class="brand"><svg width="39" height="39" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" fill="#a2e8cc" rx="10"/><path d="M4 21h7l4-10 7 19 4-12 3 3h7" stroke="#102d33" stroke-width="2.4" stroke-linejoin="round" fill="none"/></svg><div><b>Field Notes</b><span class="mono">ELECTRICITY LAB</span></div><button id="menu" aria-controls="nav" aria-expanded="false">Menu ☰</button></div><nav id="nav" aria-label="Research sections"></nav><div class="foot"><b>Offline edition</b><p>30 December 2026<br>Research &amp; simulation<br>No bench data collected</p></div></aside>
-<main><div id="top" class="bar topline"></div><div id="page"></div></main>
+<a href="#page" class="skip" id="skip">Skip to content</a>
+<header id="mast"><div class="shell mast-row">
+<a class="wordmark" href="#overview" aria-label="Field Notes home">
+<svg viewBox="0 0 48 42" width="44" height="40" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M3 21h6M14 13v16M20 4v34M26 9v24M32 16v10M37 21h7"/></svg>Field Notes</a>
+<nav id="nav" aria-label="Main navigation">
+<a href="#overview">Overview</a><a href="#atlas">Phenomena</a><a href="#rank">Rankings</a><a href="#models">Simulations</a><a href="#bench">Experiments</a>
+<button id="more" aria-expanded="false" aria-controls="moreLinks">More <svg width="13" height="8" viewBox="0 0 14 8" aria-hidden="true"><path d="m1 1 6 6 6-6" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>
+<div id="moreLinks"><a href="#report">Research findings</a><a href="#ideas">10 hypotheses</a><a href="#market">Commercial cases</a><a href="#methods">Theory and methods</a><a href="#lean">Lean proofs</a><a href="#review">Critical review</a><a href="#sources">Sources and code</a></div>
+</nav>
+<div class="mast-tools"><button id="find" aria-label="Search all research" title="Search all research (Ctrl or ⌘ K)"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="10.2" cy="10.2" r="6.8"/><path d="m15 15 6 6"/></svg></button>
+<a class="github" href="https://github.com/t1mom777/electricity-discovery" target="_blank" rel="noopener noreferrer"><svg width="19" height="19" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none" aria-hidden="true"><circle cx="6" cy="5" r="2.5"/><circle cx="18" cy="5" r="2.5"/><circle cx="12" cy="19" r="2.5"/><path d="M6 7.5v2Q6 12 9 12h6q3 0 3-2.5v-2M12 12v4.5"/></svg>GitHub</a>
+<button id="menu" aria-label="Toggle navigation" aria-controls="nav" aria-expanded="false"><svg width="25" height="25" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><path d="M2 5h20M2 12h20M2 19h20"/></svg></button></div>
+</div></header>
+<main class="shell"><div id="top" class="bar topline"></div><div id="page" tabindex="-1">
+<h1>Electricity beyond AC and DC</h1><p>Explore 60 phenomena, 10 hypotheses and nine simulations. Enable JavaScript to interact with the data, or read the <a href="https://github.com/t1mom777/electricity-discovery/blob/main/Rankings.md">rankings on GitHub</a>.</p>
+</div></main>
+<footer><div class="shell foot-grid">
+<div><strong>Field Notes</strong><p>Research and simulations<br>30 December 2026</p><a href="https://github.com/t1mom777/electricity-discovery/archive/refs/heads/main.zip">Download the full archive</a></div>
+<div><b>Explore</b><a href="#atlas">60 phenomena</a><a href="#rank">Interactive rankings</a><a href="#ideas">10 hypotheses</a><a href="#market">5 commercial cases</a></div>
+<div><b>Laboratory</b><a href="#models">9 simulations</a><a href="#bench">3 experiments</a><a href="#methods">Theory and methods</a><a href="#lean">Lean proofs</a></div>
+<div><b>Evidence</b><a href="#report">Research findings</a><a href="#review">Critical review</a><a href="#sources">References and code</a><a href="https://github.com/t1mom777/electricity-discovery">GitHub repository</a></div>
+</div></footer>
+<dialog id="search" aria-label="Research search">
+<form method="dialog"><label for="global">Search the research</label><button aria-label="Close search" value="close">×</button></form>
+<input type="search" id="global" placeholder="Try Wiegand, salinity, H01 or a patent number" autocomplete="off" autofocus>
+<div id="matches" aria-live="polite"></div>
+</dialog>
 <script>
 const D=/*DATA_HERE*/;
 const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)], esc=x=>String(x).replace(/[&<>"']/g,s=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[s]));
@@ -22,8 +53,8 @@ const ico=n=>'<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="
 icons.lean="M3 5h8l-6 7 6 7H3 M13 13l3 3 6-8";
 icons.rank="M3 6h2m3 0h13M3 12h2m3 0h9M3 18h2m3 0h5";
 const nav=[['overview','Overview'],['rank','Rankings'],['atlas','Phenomena','60'],['ideas','Hypotheses','10'],['market','Case studies','05'],['models','Simulations','09'],['bench','Bench tests','03'],['methods','Theory & methods'],['lean','Lean proofs'],['review','Critical review'],['sources','Sources & code']];
-const ext=(u,t)=>'<a href="'+esc(u)+'" target="_blank" rel="noopener noreferrer">'+esc(t)+' ↗</a>';
-const btn=(k,t,cl='btn')=>'<button class="'+cl+'" data-go="'+k+'">'+t+(cl.includes('btn')?ico('arrow'):'')+'</button>';
+const ext=(u,t)=>'<a href="'+esc(u)+'" target="_blank" rel="noopener noreferrer">'+esc(t)+'</a>';
+const btn=(k,t,cl='btn')=>'<button class="'+cl+'" data-go="'+k+'">'+t+'</button>';
 const dl=(f,t)=>'<button class="btn" data-dl="'+f+'">'+ico('down')+esc(t)+'</button>';
 const head=(k,t,p)=>'<div class="heading"><div class="eyebrow">'+k+'</div><h1>'+t+'</h1><p>'+p+'</p></div>';
 const prose=k=>'<article class="box prose">'+D.pages[k]+'</article>';
@@ -36,7 +67,7 @@ const el=e.target.closest('[data-go],[data-dl]');if(!el)return;
 if(el.dataset.go)go(el.dataset.go);
 if(el.dataset.dl){let f=el.dataset.dl,c=D.sim.charts[f.split('.')[0]],v=D.downloads[f]??(f=='simulate.py'?D.code:f=='results.json'?JSON.stringify(D.sim,null,2):[c.fields,...c.rows].map(r=>r.join(',')).join('\r\n'));save(f,v)}
 });
-$('#menu').onclick=()=>$('#menu').setAttribute('aria-expanded',$('#nav').classList.toggle('open'));
+
 
 const specs={
 period:['Cycle duration','When insulation wins',900,'µW',2016.23,'At 900 seconds, the sleeve preserves a larger temperature difference. Beyond 33.6 minutes, the exposed block wins. The ideal fixed rear is an upper reference.','Raw electrical power into 2 Ω. Surface ±5 K around ambient. Same mass, different rear heat leakage.'],
@@ -53,11 +84,16 @@ const palette=['#007665','#c35422','#3e63a0','#86519c','#66797b'],fmt=(v,d=2)=>v
 let activePlot=null;
 function chart(key,mini=false){
 let s=specs[key],d=D.sim.charts[key],rows=d.rows,fields=d.fields,fig=$('#plot'),pos=rows.findIndex(r=>r[0]>=s[2]-1e-7),on=fields.slice(1).map((_,i)=>key!='period'||i<2);
-fig.innerHTML='<div class="bar"><div class="eyebrow">'+(mini?'H01 &nbsp; / &nbsp; Model prediction':'Simulated response')+'</div><span class="tag"> '+(key=='tubes'?'Ratio':'Power · '+s[3])+'</span></div><h2>'+s[1]+'</h2><div class="legend"></div><div class="figure"></div><div class="bar"><label for="slider" class="small">'+fields[0]+'</label><output id="xval" class="axisline"></output></div><input type="range" id="slider" class="xslider" aria-label="'+esc(fields[0])+'" min="0" step="1" max="'+(rows.length-1)+'" value="'+pos+'"><div class="readouts" aria-live="polite"></div><p class="summary">'+s[6]+'</p>'+(mini?'<div class="chartmore">'+btn('models/period','Explore all nine graphs','link')+'<span class="small">Drag or point to inspect</span></div>':'<div class="chartmore">'+dl(key+'.csv','Graph data')+btn('methods','Model assumptions','link')+'</div>');
+fig.innerHTML='<div class="bar"><div class="eyebrow">'+'Simulated response'+'</div><span class="tag"> '+(key=='tubes'?'Ratio':'Power · '+s[3])+'</span></div><h2>'+s[1]+'</h2><div class="legend"></div><div class="figure"></div><div class="bar"><label for="slider" class="small">'+fields[0]+'</label><output id="xval" class="axisline"></output></div><input type="range" id="slider" class="xslider" aria-label="'+esc(fields[0])+'" min="0" step="1" max="'+(rows.length-1)+'" value="'+pos+'"><div class="readouts" aria-live="polite"></div><p class="summary">'+s[6]+'</p>'+(mini?'<div class="chartmore"><a class="link" href="#models/period">Explore all nine simulations</a><span class="small">Drag to inspect</span></div>':'<div class="chartmore">'+dl(key+'.csv','Graph data')+btn('methods','Model assumptions','link')+'</div>');
+if(mini){
+  fig.querySelector('.bar').innerHTML='<h2>When insulation helps</h2><span class="tag">Simulation</span>';
+  fig.querySelector('.bar + h2').outerHTML='<p>Compare power in microwatts (µW) from a thermoelectric generator with an insulated or exposed heat sink.</p>';
+  fig.querySelector('.summary').remove();
+}
 const surface=fig.querySelector('.figure'),slider=$('#slider'),legend=fig.querySelector('.legend');
 let left,right,w;
 function paint(){
-let W=Math.max(surface.clientWidth,235),H=mini?(W<390?188:222):(W<440?245:305);
+let W=Math.max(surface.clientWidth,235),H=mini?(W<390?175:185):(W<440?245:305);
 left=key=='salinity'?43:W<380?40:50;right=16;w=W-left-right;
 let top=22,bottom=H-30,lo=rows[0][0],hi=rows.at(-1)[0],X=x=>left+w*(x-lo)/(hi-lo);
 let values=rows.flatMap(r=>r.slice(1).filter((_,i)=>on[i])),vmax=Math.max(...values,0.001),vmin=Math.min(...values,0);
@@ -88,21 +124,9 @@ surface.onpointermove=surface.onpointerdown=e=>{let n=Math.max(0,Math.min(rows.l
 redrawLegend();paint();activePlot=paint
 }
 window.onresize=()=>activePlot?.();
-const thermalSketch='<svg viewBox="0 0 306 130" role="img" aria-label="A temperature wave drives a thermoelectric tile in contact with a sleeved rear heat store. Two wires lead to a resistor."><g stroke="#40726a" fill="none" stroke-width="1.5"><path d="M112 38V14H176l4 -6 7 12 7 -12 7 12 7 -12 4 6h44v75H121V76"/><path d="M16 65q10 -44 20 0t20 0 20 0" stroke="#c35422" stroke-width="3"/><path d="M78 65h14l-5 -5m5 5-5 5"/><rect x="98" y="32" width="11" height="62" rx="2" fill="#d38355"/><rect x="110" y="32" width="18" height="62" rx="1" fill="#fff"/><path d="M115 37v12h8V37M115 56v12h8V56M115 75v12h8V75" stroke-width="2.6" stroke="#23575c"/><path fill="#81b4a9" d="M130 32h72v8h-55v9h55v8h-55v9h55v8h-55v10h55v10h-72z"/><path d="M133 28h76v70h-76" stroke-width="4" stroke="#007665" stroke-dasharray="5 3"/></g><g font-family="Consolas,monospace" font-size="11.5" fill="#285551"><text x="13" y="116">Source</text><text x="104" y="116">TEG</text><text x="149" y="116">Buffer</text><text x="230" y="116">Load</text><text x="226" y="42">2 Ω</text></g></svg>';
-function home(){
-$('#page').innerHTML=head('Research dashboard','Electricity beyond AC &amp; DC','The same current can hide different carriers, fields and energy sources. The strongest bench lead is a heat sink that sometimes works better insulated.')+
-'<div class="hero"><section class="box graphcard" id="plot"></section><article class="box cardlead"><span class="eyebrow">First experiment &nbsp; / &nbsp; H01</span><h2>Keep the heat, or let it escape?</h2>'+thermalSketch+'<p>At a 15-minute cycle, the insulated block gives <strong>25% more modeled load power</strong>. At one hour it gives 47% less. The heat source must already be cycling.</p><p class="small">CAD $52 parts estimate · Shop instruments assumed</p>'+btn('bench/e01','Open the bench test','btn primary')+'</article></div>'+
-'<section class="section"><div class="bar"><h2>What deserves attention</h2>'+btn('rank','Rank all 60 phenomena','btn primary')+'</div><div class="grid2">'+[
-['Published measurement','Humidity cycles ran a real load','One cell averaged 17.5 µW into 36 Ω over its first three months outdoors. Output later stopped. A separate trial relied on a rechargeable buffer.','review','Check the evidence'],
-['Commercial example','A switch powered by a press','A commercial kinetic converter specifies 120–210 µJ per actuation. That can pay for a short message where installing a cable would be expensive.','market','Compare five technologies'],
-['Lowest-cost test','CAD $8 to test coil cancellation','Use two low-voltage sources and one load. A phase change moves predicted power from 5 to 45 µW. The setup tests combining, not mechanical efficiency.','bench/e02','See the circuit'],
-['High uncertainty','Can two views of the sky beat one?','Separate infrared detectors might recover angular mismatch. A resistance-unit conflict in the original paper makes direct loaded measurement essential.','ideas/H09','Challenge the hypothesis']
-].map(([k,t,p,a,l])=>'<article class="box finding"><div class="eyebrow">'+k+'</div><h3>'+t+'</h3><p>'+p+'</p>'+btn(a,l,'link')+'</article>').join('')+'</div></section><div class="quiet">No reviewed claim establishes a new fundamental form of electricity. '+btn('methods','See what would count','link')+'</div>';chart('period',true)
-}
-
 function atlas(id){
 $('#page').innerHTML=head('Evidence atlas &nbsp; / &nbsp; 60 entries','What is actually different?','Select a row to see the energy source, how the effect is produced, its governing equation and an experiment that distinguishes it. The ID stays the same across the atlas and the rankings.')+
-'<div class="box tablebox"><div class="tools bar"><input type="search" id="query" class="input" placeholder="Search by effect, source or use" aria-label="Search phenomena"><select id="cat" aria-label="Mechanism"><option value="">All mechanisms</option>'+[...new Set(D.atlas.map(x=>x.category))].map(x=>'<option>'+x+'</option>').join('')+'</select><select id="maturity" aria-label="Evidence maturity"><option value="">All evidence</option><option>Established</option><option>Emerging</option></select>'+btn('rank','Compare ranks')+dl('comparison.csv','All CSV')+'</div><div class="scroll"><table class="atlas"><thead><tr><th id="count"></th><th>Physical difference</th><th>What reaches the load</th><th>Evidence</th></tr></thead><tbody id="entries"></tbody></table></div></div><p class="quiet">Established refers to the effect. Emerging marks an experimentally demonstrated approach with open practical questions. The cited result may be an analogue or an inferred estimate. Scroll horizontally on narrow screens.</p>';
+'<div class="box tablebox"><div class="tools bar"><input type="search" id="query" class="input" placeholder="Search by effect, source or use" aria-label="Search phenomena"><select id="cat" aria-label="Mechanism"><option value="">All mechanisms</option>'+[...new Set(D.atlas.map(x=>x.category))].map(x=>'<option>'+x+'</option>').join('')+'</select><select id="maturity" aria-label="Evidence maturity"><option value="">All evidence</option><option>Established</option><option>Emerging</option></select>'+btn('rank','Compare ranks')+dl('comparison.csv','All CSV')+'</div><div class="scroll"><table class="atlas"><thead><tr><th id="count"></th><th>Physical difference</th><th>What reaches the load</th><th>Evidence</th></tr></thead><tbody id="entries"></tbody></table></div></div><p class="quiet">Established refers to the effect. Emerging marks an experimentally demonstrated approach with open practical questions. The cited result may be an analogue or an inferred estimate. </p>';
 function refresh(){
 let a=D.atlas.map((p,i)=>({...p,i})).filter(p=>(!$('#cat').value||p.category==$('#cat').value)&&(!$('#maturity').value||p.maturity==$('#maturity').value)&&Object.values(p).join(' ').toLowerCase().includes($('#query').value.toLowerCase()));
 $('#count').textContent=a.length+' of 60';$('#entries').innerHTML=a.map(p=>'<tr class="data" data-p="'+p.i+'"><td><button aria-expanded="false"><span class="num">'+String(p.i+1).padStart(2,'0')+' · </span>'+esc(p.name)+' +</button><small>'+p.category+'</small></td><td>'+esc(p.difference)+'</td><td>'+esc(p.output)+'</td><td>'+tag(p.maturity)+'</td></tr>').join('')||'<tr><td colspan="4">No matching effects. Clear a filter to see more.</td></tr>'
@@ -117,9 +141,11 @@ $('#page').innerHTML=head('Research proposals &nbsp; / &nbsp; 10 tests','Hypothe
 '<div class="bar gap"><span class="small">Select a proposal for mechanism, controls and prior art.</span>'+btn('rank/hypotheses','Compare ranks')+dl('hypotheses.csv','All hypotheses')+'</div><div class="stack">'+D.ideas.map(h=>'<details class="box" id="'+h.id+'" '+(h.id==(id||'H01')?'open':'')+'><summary><span class="num">'+h.id+'</span>'+esc(h.name)+'</summary><div class="inside">'+pair(h,[['mechanism','Proposed mechanism'],['source','Energy source']])+'<div class="equation">'+esc(h.equation)+'</div>'+pair(h,[['make','How to produce it'],['measure','How to measure it'],['predict','Prediction or proposed gate'],['disprove','What would rule it out'],['use','Possible use'],['limit','Physical and practical limits'],['prior','Closest research'],['patent','Patent context']])+'<p class="strip section"><strong>Open question</strong> &nbsp; '+esc(h.gap)+'</p><div class="bar wrap section">'+ext(h.url,'Research record')+ext(h.patentUrl,'Patent record')+({H01:'period',H02:'coils',H03:'beams',H05:'tubes'}[h.id]?btn('models/'+{H01:'period',H02:'coils',H03:'beams',H05:'tubes'}[h.id],'View simulation','link'):'')+'</div><small class="small">Search terms · '+esc(h.query)+'</small></div></details>').join('')+'</div>';
 if(/^H(0[1-9]|10)$/.test(id))document.getElementById(id).scrollIntoView()
 }
-function market(){
+function market(id){
+const selected=/^[1-5]$/.test(id)?Number(id)-1:0;
 $('#page').innerHTML=head('Engineering decision &nbsp; / &nbsp; Five case studies','Where useful power pays','These five harvesters were selected for specific installations. The Rankings section compares all 60 entries. The comparison includes existing AC wiring, DC supplies and cells.')+
-'<div class="bar gap"><span class="small">Open any row for efficiency, density, cost, life and risk.</span>'+dl('commercial.csv','Commercial CSV')+'</div><div class="stack">'+D.commercial.map((t,i)=>'<details class="box" '+(!i?'open':'')+'><summary><span class="num">0'+(i+1)+'</span>'+esc(t.name)+'</summary><div class="inside"><div class="bar gap">'+tag(t.market)+'<p>'+esc(t.case)+'</p></div>'+pair(t,[['path','Reproduction and energy path'],['scale','Operating point'],['efficiency','Efficiency and boundary'],['density','Energy or power density'],['loss','Delivery losses and heat'],['baseline','Conventional alternative'],['cost','Generation and service cost'],['life','Life and degradation'],['risk','Equipment and safety'],['novel','Novelty and scalability']])+'<div class="section">'+ext(t.url,t.ref)+'</div></div></details>').join('')+'</div><section class="section">'+prose('Economics')+'</section>'
+'<div class="bar gap"><span class="small">Open any row for efficiency, density, cost, life and risk.</span>'+dl('commercial.csv','Commercial CSV')+'</div><div class="stack">'+D.commercial.map((t,i)=>'<details class="box" '+(i===selected?'open':'')+'><summary><span class="num">0'+(i+1)+'</span>'+esc(t.name)+'</summary><div class="inside"><div class="bar gap">'+tag(t.market)+'<p>'+esc(t.case)+'</p></div>'+pair(t,[['path','Reproduction and energy path'],['scale','Operating point'],['efficiency','Efficiency and boundary'],['density','Energy or power density'],['loss','Delivery losses and heat'],['baseline','Conventional alternative'],['cost','Generation and service cost'],['life','Life and degradation'],['risk','Equipment and safety'],['novel','Novelty and scalability']])+'<div class="section">'+ext(t.url,t.ref)+'</div></div></details>').join('')+'</div><section class="section">'+prose('Economics')+'</section>';
+if(id)$('#page details[open]').scrollIntoView()
 }
 function models(key){
 key=Object.hasOwn(specs,key)?key:'period';let spec=specs[key],c=D.sim.charts[key];
@@ -158,17 +184,18 @@ $('#page').innerHTML=head('Reproducibility','Sources & code','Review the Python 
 '<div class="box"><div class="bar gap"><h2>Run the simulations</h2>'+dl('simulate.py','Python source')+'</div><div class="flex wrap">'+dl('requirements.txt','Dependencies')+dl('replay.py','Trace replay')+dl('example-cycle.csv','Example CSV')+dl('results.json','Results JSON')+dl('sources.csv','References CSV')+btn('report','Reproduction guide','link')+'</div><div class="flex wrap section">'+dl('comparison.csv','Phenomena CSV')+dl('hypotheses.csv','Hypotheses CSV')+dl('commercial.csv','Commercial CSV')+dl('rankings.csv','Rankings CSV')+dl('hypothesis-rankings.csv','Proposal ranks')+'</div><details class="section"><summary>Read simulate.py</summary><pre class="source">'+esc(D.code)+'</pre></details><details class="section"><summary>Read replay.py</summary><pre class="source">'+esc(D.downloads['replay.py'])+'</pre></details><details class="section"><summary>Computed thresholds, sensitivity and energy checks</summary><pre class="source">'+esc(JSON.stringify(D.sim.stats,null,2))+'</pre></details></div>'+
 '<div class="box section"><h2>Follow the citations</h2>'+D.trails.map(t=>'<div class="trail"><h3>'+esc(t.name)+'</h3><p>'+esc(t.trail)+'</p>'+ext(t.url,'Starting paper')+' &nbsp; · &nbsp; '+ext(t.second,'Cited work')+'</div>').join('')+'</div>'+
 '<div class="box section"><div class="bar gap"><h2 id="refcount"></h2><span class="small">Patents indicate adjacent work only</span></div><div class="bar tools"><input id="findref" type="search" class="input" placeholder="Search references, topics or patent numbers" aria-label="Search references"><select id="kind" aria-label="Reference group"><option value="">All types</option>'+[...new Set(D.refs.map(r=>r.group))].map(g=>'<option>'+g+'</option>').join('')+'</select></div><div id="refs"></div></div>';
-function refList(){let arr=D.refs.filter(r=>(!$('#kind').value||r.group==$('#kind').value)&&(r.reference+' '+r.url).toLowerCase().includes($('#findref').value.toLowerCase()));$('#refcount').textContent=arr.length+' references';$('#refs').innerHTML=arr.map(r=>'<a class="ref" target="_blank" rel="noopener noreferrer" href="'+esc(r.url)+'"><small>'+esc(r.group)+'</small><span>'+esc(r.reference)+'</span><span>↗</span></a>').join('')||'<p class="section">Try a different search or clear the type filter.</p>'}
+function refList(){let arr=D.refs.filter(r=>(!$('#kind').value||r.group==$('#kind').value)&&(r.reference+' '+r.url).toLowerCase().includes($('#findref').value.toLowerCase()));$('#refcount').textContent=arr.length+' references';$('#refs').innerHTML=arr.map(r=>'<a class="ref" target="_blank" rel="noopener noreferrer" href="'+esc(r.url)+'"><small>'+esc(r.group)+'</small><span>'+esc(r.reference)+'</span></a>').join('')||'<p class="section">Try a different search or clear the type filter.</p>'}
 $('#findref').oninput=$('#kind').onchange=refList;refList()
 }
 /*RANK_JS*/
+/*SITE_JS*/
 function render(){
 activePlot=null;let [k,id]=location.hash.slice(1).split('/');if(!nav.some(n=>n[0]===k)&&k!='report')k='overview';
-$('#nav').innerHTML=nav.map(([a,t,n],i)=>({0:'<div class="navhead">RESEARCH</div>',5:'<div class="navhead">LABORATORY</div>',7:'<div class="navhead">DOCUMENTATION</div>'}[i]||'')+'<a href="#'+a+'" '+(a==k?'class="active" aria-current="page"':'')+'>'+ico(a)+t+(n?'<span>'+n+'</span>':'')+'</a>').join('');
-$('#nav').classList.remove('open');$('#menu').setAttribute('aria-expanded','false');
-$('#top').innerHTML='<span class="mono">30 DEC 2026 &nbsp;/&nbsp; '+(nav.find(n=>n[0]===k)?.[1]||'Report').toUpperCase()+'</span>'+(k==='report'?dl('README.md','Markdown'): '<button class="btn" data-go="report">'+ico('report')+'Decision report</button>');
+pageHeader(k);
 window.scrollTo(0,0);
-if(k=='overview')home();else if(k=='rank')rankView(id);else if(k=='atlas')atlas(id);else if(k=='ideas')ideas(id);else if(k=='market')market();else if(k=='models')models(id);else if(k=='bench')bench(id);else if(k=='lean')leanProofs();else if(k=='sources')sources();else $('#page').innerHTML=prose({methods:'Methods',review:'skeptic',report:'README'}[k]);
+if(k=='overview')home();else if(k=='rank')rankView(id);else if(k=='atlas')atlas(id);else if(k=='ideas')ideas(id);else if(k=='market')market(id);else if(k=='models')models(id);else if(k=='bench')bench(id);else if(k=='lean')leanProofs();else if(k=='sources')sources();else $('#page').innerHTML=prose({methods:'Methods',review:'skeptic',report:'README'}[k]);
+$$('.scroll').forEach(el=>el.tabIndex=0);
+if(!id)$('#page').focus({preventScroll:true});
 }
 window.addEventListener('hashchange',render);render()
 </script></body></html>
