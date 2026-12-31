@@ -1,0 +1,112 @@
+{
+  "lean": "4.34.1",
+  "modules": {
+    "Thermal": {
+      "theorems": [
+        "heatBalance",
+        "mismatchIdentity",
+        "matchedLoadBound",
+        "denominatorPositive",
+        "gainFactor",
+        "sleeveWinsIff",
+        "loadedConductance",
+        "nominalQuadratic",
+        "nominalIncreasing",
+        "uniqueTie",
+        "reversalBracket",
+        "fifteenMinutes",
+        "oneHour",
+        "weakBareSink"
+      ],
+      "dependencies": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "table_checks": 240,
+      "columns": [
+        "period.Sleeved",
+        "period.Exposed"
+      ]
+    },
+    "Motion": {
+      "theorems": [
+        "polarity_gap",
+        "series_nonnegative",
+        "independent_bound",
+        "trace_bound",
+        "equal_voltage",
+        "switching_threshold",
+        "separate_net_wins",
+        "nominal_power",
+        "split_mean_bound"
+      ],
+      "dependencies": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "table_checks": 101,
+      "columns": [
+        "coils.Switched net"
+      ]
+    },
+    "Transport": {
+      "theorems": [
+        "ionicResistance_preserved",
+        "pressureDrop_scaled",
+        "inventory_scaled",
+        "rinse_example",
+        "reversal_cancels_offset",
+        "hotspot_rejects_affine",
+        "matching_optimal",
+        "mismatch_identity",
+        "independent_dominates_parallel",
+        "two_to_one_example"
+      ],
+      "dependencies": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "table_checks": 162,
+      "columns": [
+        "tubes.Tube pressure ratio",
+        "tubes.Volume ratio"
+      ]
+    },
+    "Signals": {
+      "theorems": [
+        "shutter_difference",
+        "shutter_abba",
+        "bridge_matched",
+        "bridge_leakage",
+        "buffers_telescope",
+        "buffers_periodic",
+        "work_offset",
+        "closed_work_invariant"
+      ],
+      "dependencies": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "table_checks": 0,
+      "columns": []
+    }
+  },
+  "absolute_tolerance": "1/10000000",
+  "sha256": {
+    "lean-toolchain": "d5edba4e4b8faad9c1baeadb265716d20d03be4d1a2647dc5e35b0c0325bea7b",
+    "check_lean.py": "6ec4b945e513b15f41ba8d8cbc76b602aacd5ac74d72ea6120f187c91c151fdf",
+    "simulate.py": "a5b9ccfdb1e4e80dd53da15664580edbdc98820a73b8d2263df0071f4e49034d",
+    "results.json": "549dfee1470e20397f86d22e74e3beab92e7327a21ed026f02ae39bb4c83b37c",
+    "Thermal.lean": "d587de796d861ff244db8139cc0ca06f79c4a4ebaf49e125f04c6b57516449bd",
+    "Motion.lean": "b1cfd4241610fb028b6fad25b3525f91a26b5e680a3e8b2b46204ad014191f13",
+    "Transport.lean": "8b8992aa35edf047c02a55487e49376416f98479ffb608fa262ebd35c4a37ee4",
+    "Signals.lean": "48591ebd34ac95693a9f4cb845cce9fdb6bdea74ab3e9dae7691d52334f97e81",
+    "period.csv": "bba982fd00a4f20bcbdbb07667dc39a5b6cd6c63502333206273b46617a5ae68",
+    "coils.csv": "8c595b00a23460a36add0bc18143704cfecbece6445569b662d9605fb1e11f3f",
+    "tubes.csv": "36309c7d9cc9bde11e4df799622463f0227f1d1b9a8a98749134ae4123d1fbb5"
+  }
+}

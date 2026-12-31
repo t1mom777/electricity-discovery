@@ -2,6 +2,7 @@
 from pathlib import Path
 import csv,json, re, base64
 from markdown_it import MarkdownIt
+from check_lean import digest
 P=Path(__file__).resolve().parent
 def read(f): return (P/f).read_text(encoding='utf-8-sig')
 def get(name): return json.loads(read(name+'.json'))
@@ -32,7 +33,7 @@ for t in trails:
     ref('Trails',t['trail'],t['second'])
 md=MarkdownIt('commonmark',{'html':False}).enable('table')
 pages={}
-for name in ['Methods','Economics','e01','e02','e03','skeptic','README']:
+for name in ['Methods','Economics','e01','e02','e03','skeptic','README','Formal']:
     raw=read(name+'.md')
     # GitHub's file links are unnecessary in the standalone offline report.
     raw=re.sub(r'<!-- repository-guide -->.*?<!-- end-repository-guide -->\n', '', raw, flags=re.S)
@@ -50,6 +51,11 @@ for n,data in [('comparison',atlas),('hypotheses',ideas),('commercial',commercia
     export(n,data)
 payload=dict(atlas=atlas,ideas=ideas,commercial=commercial,trails=trails,refs=records,sim=sim,pages=pages,
              code=read('simulate.py'),downloads={f:read(f) for f in ['README.md','replay.py','example-cycle.csv','requirements.txt','comparison.csv','hypotheses.csv','commercial.csv','sources.csv']})
+proof=get('lean-checks')
+payload['proof']=proof
+payload['proofCurrent']=all(digest(name)==expected for name,expected in proof['sha256'].items())
+payload['downloads'].update({f:read(f) for f in ['lean-toolchain','lean-checks.json','check_lean.py',
+                             'Formal.md',*(name+'.lean' for name in proof['modules'])]})
 doc=read('template.html').replace('/*DATA_HERE*/',json.dumps(payload,ensure_ascii=False,separators=(',',':')).replace('</','<\\/'))
 assert '/*DATA_HERE*/' not in doc and 'undefined<' not in doc
 (P/'index.html').write_text(doc,encoding='utf8')

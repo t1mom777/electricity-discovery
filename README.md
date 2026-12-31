@@ -14,6 +14,8 @@ Extract the ZIP and open **index.html** in a browser. The interactive dashboard 
 | Evidence and prior art | [20 phenomena](comparison.csv) · [10 hypotheses](hypotheses.csv) · [Sources and patents](sources.csv) |
 | Engineering | [Five commercial candidates](commercial.csv) · [Costs and alternatives](Economics.md) |
 | Scientific review | [Equations and assumptions](Methods.md) · [Independent skeptical review](skeptic.md) |
+| Lean 4 proofs | [Proof guide](Formal.md) · [Thermal](Thermal.lean) · [Motion](Motion.lean) · [Transport](Transport.lean) · [Signals](Signals.lean) |
+| Verification | [Run the checker](check_lean.py) · [Theorem inventory and audit](lean-checks.json) |
 | Bench protocols | [Thermal sleeve](e01.md) · [Coil emulator](e02.md) · [Rinse tubing](e03.md) |
 | Reproduction | [Simulations](simulate.py) · [Trace replay](replay.py) · [Synthetic input](example-cycle.csv) · [Numerical results](results.json) |
 
@@ -54,6 +56,8 @@ H02 switching improves a fixed series connection in the model but loses to separ
 ## Reproduce and inspect
 
 Open **index.html** locally. All interactive views, nine data sweeps, report, simulation source and tables work without a server. External papers require a connection. Use **comparison.csv**, **hypotheses.csv**, **commercial.csv**, **sources.csv**, **Methods.md**, **Economics.md**, **skeptic.md** and **e01.md** through **e03.md** for direct access. All thresholds are proposed. The investigation involved no purchases or hardware operation. Some prior work was accessible only as abstracts. Patent records establish adjacent disclosures only.
+
+**Lean 4 verification.** Run `python check_lean.py` with Lean 4.34.1 available to verify 41 public theorems covering mathematical claims in H01–H10 and 503 exported numerical values. The thermal proof checks that the nominal sign rule is strictly increasing in squared frequency. At the stated rational approximation to π the preferred mounting reverses between 2,016.23 and 2,016.24 seconds. This is a property of the ideal model. Physical uncertainty is much larger. The dashboard's **Lean proofs** section includes the source, assumptions and exact scope.
 
 With Python 3.12 in this folder and the listed packages available, run
 
