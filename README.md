@@ -3,7 +3,7 @@
 **30 December 2026 · Research and simulation report · No new hardware measurements**
 
 <!-- repository-guide -->
-What could distinguish two devices with identical voltage and current at their terminals? This investigation compares 20 physical effects, proposes 10 falsifiable hypotheses and tests engineering predictions in nine numerical sweeps.
+What could distinguish two devices with identical voltage and current at their terminals? This investigation compares 60 electrical phenomena and implementations, proposes 10 falsifiable hypotheses and tests engineering predictions in nine numerical sweeps.
 
 **[Download the complete research package](https://github.com/t1mom777/electricity-discovery/archive/refs/heads/main.zip)** · [View the four main plots](predictions.png)
 
@@ -11,8 +11,9 @@ Extract the ZIP and open **index.html** in a browser. The interactive dashboard 
 
 | Explore | Research files |
 | --- | --- |
-| Evidence and prior art | [20 phenomena](comparison.csv) · [10 hypotheses](hypotheses.csv) · [Sources and patents](sources.csv) |
-| Engineering | [Five commercial candidates](commercial.csv) · [Costs and alternatives](Economics.md) |
+| Interactive rankings | [Full 60 + 10 tables](Rankings.md) · [Scoring and sensitivity](Ranking-guide.md) · [All 60 ranks](rankings.csv) · [Proposal ranks](hypothesis-rankings.csv) |
+| Evidence and prior art | [60 phenomena](comparison.csv) · [10 hypotheses](hypotheses.csv) · [Sources and patents](sources.csv) |
+| Engineering | [Five commercial case studies](commercial.csv) · [Costs and alternatives](Economics.md) |
 | Scientific review | [Equations and assumptions](Methods.md) · [Independent skeptical review](skeptic.md) |
 | Lean 4 proofs | [Proof guide](Formal.md) · [Thermal](Thermal.lean) · [Motion](Motion.lean) · [Transport](Transport.lean) · [Signals](Signals.lean) |
 | Verification | [Run the checker](check_lean.py) · [Theorem inventory and audit](lean-checks.json) |
@@ -24,9 +25,13 @@ The proposed designs have not been tested on hardware. Prior-art searches do not
 ## Findings
 <!-- end-repository-guide -->
 
+**What ranks first depends on the job.** Among 60 entries, capacitive displacement current leads transfer, and double-layer capacitors lead storage under the balanced weights. Of the generators, indoor dye-sensitized cells lead on balance while Seebeck conversion leads for the calibration shop. For fundamental transport research, fractional Hall quasiparticles and hydrodynamic electron flow tie for first. These are judgments on nine explicit criteria. They do not measure efficiency. The ten untested proposals are ranked separately. H01 leads under all four presets.
+
+**What changed with 40 more entries?** One practical alternative to a thermal harvester is using light that is already on. With eight daily light hours at [Ricoh’s specified test point](https://www.ricoh.com/technology/tech/066_dssc), an assumed 75% net conversion and storage efficiency and 10 µW of overhead, one 276 µW module leaves 59 µW averaged over the day. Two leave 128 µW. Check the actual spectrum, dark intervals and storage before relying on either estimate.
+
 **Most surprising loaded result.** A humidity cycle can recharge a concentration difference. [Komazaki et al. (2025), §3.3 and Fig. 6](https://advanced.onlinelibrary.wiley.com/doi/full/10.1002/aesr.202400342) measured an average 17.5 µW into 36 Ω during the first three months outdoors, about 1.51 J/day. The cell later stopped. Electrode damage was suspected. Their separate two-cell sensor demonstration included a rechargeable buffer. Neither result supports unlimited power from equilibrium air.
 
-**Best application today.** Use a press to power its own wireless switch where adding wire is expensive. The [ECO 260 specification](https://www.enocean.com/wp-content/uploads/downloads-produkte/en/products/enocean_modules/ECO-260/ECO_260_Datasheet_Datasheet_Nov2025.pdf) lists 120–210 µJ per actuation with suitable electronics. For a continuously powered sensor, start with existing DC or a cell and compare the cost of access.
+**Commercial example.** Use a press to power its own wireless switch where adding wire is expensive. The [ECO 260 specification](https://www.enocean.com/wp-content/uploads/downloads-produkte/en/products/enocean_modules/ECO-260/ECO_260_Datasheet_Datasheet_Nov2025.pdf) lists 120–210 µJ per actuation with suitable electronics. For a continuously powered sensor, start with existing DC or a cell and compare the cost of access.
 
 **Cheapest experiment.** E02 uses about CAD $8 of parts with a shop generator and scope to show two equal sources both cancelling and combining. It emulates coil voltages. It cannot demonstrate a self-powered machine.
 
@@ -55,7 +60,7 @@ H02 switching improves a fixed series connection in the model but loses to separ
 
 ## Reproduce and inspect
 
-Open **index.html** locally. All interactive views, nine data sweeps, report, simulation source and tables work without a server. External papers require a connection. Use **comparison.csv**, **hypotheses.csv**, **commercial.csv**, **sources.csv**, **Methods.md**, **Economics.md**, **skeptic.md** and **e01.md** through **e03.md** for direct access. All thresholds are proposed. The investigation involved no purchases or hardware operation. Some prior work was accessible only as abstracts. Patent records establish adjacent disclosures only.
+Open **index.html** locally. Select **Rankings** to filter by service, change the weights, sort on any criterion and export the current view. All interactive views, nine data sweeps, report, simulation source and tables work without a server. External papers require a connection. Use **Rankings.md**, **Ranking-guide.md**, **rankings.csv**, **hypothesis-rankings.csv**, **comparison.csv**, **hypotheses.csv**, **commercial.csv**, **sources.csv**, **Methods.md**, **Economics.md**, **skeptic.md** and **e01.md** through **e03.md** for direct access. All thresholds are proposed. The investigation involved no purchases or hardware operation. Some prior work was accessible only as abstracts. Patent records establish adjacent disclosures only.
 
 **Lean 4 verification.** Run `python check_lean.py` with Lean 4.34.1 available to verify 41 public theorems covering mathematical claims in H01–H10 and 503 exported numerical values. The thermal proof checks that the nominal sign rule is strictly increasing in squared frequency. At the stated rational approximation to π the preferred mounting reverses between 2,016.23 and 2,016.24 seconds. This is a property of the ideal model. Physical uncertainty is much larger. The dashboard's **Lean proofs** section includes the source, assumptions and exact scope.
 
@@ -66,9 +71,10 @@ python -m pip install -r requirements.txt
 python simulate.py
 python replay.py example-cycle.csv --self-test
 python build.py
+python -m unittest test_rankings
 ```
 
-Simulation regenerates the nine CSV sweeps, results.json with numerical checks and predictions.png. The replay command checks six cases and processes a synthetic temperature cycle. Replace example-cycle.csv with a uniformly sampled full period of source and air temperatures to test your own waveform. See Methods for sampling and parameter details. Build reads the local records, Markdown and template to regenerate the dashboard and comparison files. The checked environment is recorded in results.json. Reruns can differ slightly by solver version. [GLN](https://github.com/constantterm/gln) offered no demonstrated device prediction. Fourier analysis and reversal symmetries led directly to falsifiable tests.
+Simulation regenerates the nine CSV sweeps, results.json with numerical checks and predictions.png. The replay command checks six cases and processes a synthetic temperature cycle. Replace example-cycle.csv with a uniformly sampled full period of source and air temperatures to test your own waveform. See Methods for sampling and parameter details. Build reads the local records, Markdown and template to regenerate the dashboard and comparison files. The 60 atlas records live in physics.json and the four `added-*.json` files. Edit **assessments.csv** for grades and rationales or **criteria.json** for profiles. Update the matching weight table in **Ranking-guide.md** if you change a preset. Run `python build.py` again to regenerate the tables. The ranking tests independently recompute each exported score, rank and sensitivity range. The Lean audit covers the stated model results only. It does not certify decision scores. The checked environment is recorded in results.json. Reruns can differ slightly by solver version. [GLN](https://github.com/constantterm/gln) offered no demonstrated device prediction. Fourier analysis and reversal symmetries led directly to falsifiable tests.
 
 ## Next measurement
 

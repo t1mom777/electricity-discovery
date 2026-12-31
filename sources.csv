@@ -19,6 +19,46 @@ Atlas,"Tang et al. (2016), PZT microgenerator, Figs. 5–7",https://www.nature.c
 Atlas,"Rolo et al. (2024), Adaptive rotational induction, Figs. 5, 8–9",https://www.nature.com/articles/s44172-024-00249-6
 Atlas,"Assimonis et al. (2018), Small rectenna, Figs. 11–15",https://www.nature.com/articles/s41598-018-33388-w
 Atlas,"Ono et al. (2019), Sky-facing infrared diode, Eq. 1 and Fig. 3a–b",https://doi.org/10.1063/1.5089783
+Atlas,"Lheritier et al. (2022), Nonlinear pyroelectric modules, Fig. 2 and HARV1 results",https://www.nature.com/articles/s41586-022-05069-2
+Atlas,"Duan et al. (2018), Aqueous thermogalvanic cells, Fig. 4a,d",https://www.nature.com/articles/s41467-018-07625-9
+Atlas,"LaPotin et al. (2022), Thermophotovoltaic efficiency of 40%, Fig. 3a",https://www.nature.com/articles/s41586-022-04473-y
+Atlas,"Kroeger et al. (1978), NASA TM-78941, abstract",https://ntrs.nasa.gov/citations/19780019231
+Atlas,"Omair et al. (2022), Radiative cooling at night, Fig. 3A and experimental setup",https://www.sciencedirect.com/science/article/pii/S2589004222011300
+Atlas,"Clemente & Davino (2019), Galfenol harvester, Figs. 7 and 11–13",https://www.mdpi.com/1996-1944/12/19/3199
+Atlas,"Chiu & Lee (2013), Gap-varying electret harvester, Figs. 13–14",https://ir.lib.nycu.edu.tw/bitstream/11536/20812/1/000312248200012.pdf
+Atlas,"Odagiri et al. (2024), Anomalous Nernst heat-flux sensing in GdCo, Figs. 2 and 5",https://www.nature.com/articles/s41598-024-67929-3
+Atlas,"Nakamura et al. (2017), Shift current in a ferroelectric complex, abstract and Figs. 4–5",https://www.nature.com/articles/s41467-017-00250-y
+Atlas,"Sharma et al. (2015), A carbon nanotube optical rectenna, abstract and Fig. 1",https://www.nature.com/articles/nnano.2015.220
+Atlas,"van Wees et al. (1988), Quantized point-contact conductance, Fig. 2",https://doi.org/10.1103/PhysRevLett.60.848
+Atlas,"Kemppinen et al. (2008 preprint), Quantized current in a hybrid transistor, Fig. 8",https://arxiv.org/pdf/0803.1563
+Atlas,"Saminadayar et al. (1997), Fractionally charged Laughlin quasiparticles, Fig. 2",https://arxiv.org/pdf/cond-mat/9706307
+Atlas,"König et al. (2007), Quantum spin Hall insulator state in HgTe, Fig. 4",https://arxiv.org/pdf/0710.0582
+Atlas,"Liang et al. (2018), Chiral anomaly tests in Na₃Bi and GdPtBi, Fig. 2",https://arxiv.org/pdf/1802.01544
+Atlas,"Kellogg et al. (2004), Vanishing Hall resistance in a double layer, Figs. 2–4",https://arxiv.org/pdf/cond-mat/0401521
+Atlas,"NIST (updated 2026), Quantum Voltage Project, Figs. 1–2",https://www.nist.gov/programs-projects/quantum-voltage-project
+Atlas,"Kjaergaard et al. (2016), Quantized conductance doubling, Figs. 2–3",https://arxiv.org/pdf/1603.01852
+Atlas,"Fleming & Grimes (1979), Sliding-mode conductivity in NbSe₃, abstract",https://doi.org/10.1103/PhysRevLett.42.1423
+Atlas,"Ku et al. (2020), Imaging viscous flow in graphene, Figs. 2–3",https://doi.org/10.1038/s41586-020-2507-2
+Atlas,"Griffin et al. (2015), In situ NMR of the electrical double layer, abstract",https://pubmed.ncbi.nlm.nih.gov/26099110/
+Atlas,"García-Quismondo et al. (2019), 5 kW/5 kWh vanadium demonstrator, abstract and Figs. 11, 14, 18",https://www.mdpi.com/2313-0105/5/3/52
+Atlas,"Kobald et al. (2025), Lead-free relaxor films, Fig. 5c–d",https://www.nature.com/articles/s43246-025-00968-z
+Atlas,"Brogioli et al. (2012), Capacitive mixing with activated carbon, Figs. 1, 3 and 15",https://www.ugr.es/~rul/2012_EES_Brogioli.pdf
+Atlas,"Feng et al. (2016), Single-layer MoS₂ nanopores, Fig. 3a–d",https://www.nature.com/articles/nature18593
+Atlas,"Xu et al. (2020), Droplet-based electricity generator, extended data on load dependence",https://www.nature.com/articles/s41586-020-1985-6
+Atlas,"Kurs et al. (2007), Strongly coupled magnetic resonances, abstract",https://pubmed.ncbi.nlm.nih.gov/17556549/
+Atlas,"Takahashi et al. (2019), Multilayer pipe instrumentation, Fig. 5a",https://www.mdpi.com/1424-8220/19/19/4074
+Atlas,"Fakidis, Helmers & Haas (2021), Two-metre optical power and data link, Figs. 1–2",https://publica-rest.fraunhofer.de/server/api/core/bitstreams/ea3068ee-157b-4952-899e-1d2e980e6d17/content
+Atlas,"Domínguez-Lozoya et al. (2021), Liquid metal wave generator, Figs. 9–10",https://www.mdpi.com/2071-1050/13/9/4641
+Atlas,"Single-Bit, Self-Powered Digital Counter (2020), Sensors 20, 3840, Fig. 3 and conclusions",https://www.mdpi.com/1424-8220/20/14/3840
+Atlas,"NASA NTRS 19990109095, TSS-1R 1996 flight, abstract",https://ntrs.nasa.gov/citations/19990109095
+Atlas,"Surface measurement system for atmospheric vertical conduction current density (2008), abstract",https://www.sciencedirect.com/science/article/pii/S1364682608001181
+Atlas,"Dobashi et al. (2022), Piezoionic mechanoreceptors, Science, abstract",https://pubmed.ncbi.nlm.nih.gov/35482868/
+Atlas,"Michaels et al. (2020), Chemical Science, ambient-light dye cells, abstract",https://doi.org/10.1039/C9SC06145B
+Atlas,"High performance planar germanium-on-silicon single-photon avalanche diode detectors (2019), abstract",https://www.nature.com/articles/s41467-019-08830-w
+Atlas,"Zhao et al. (2016), Ionic thermoelectric supercapacitors, Fig. 4",https://doi.org/10.1039/C6EE00121A
+Atlas,"Krupenkin & Taylor (2011), Reverse electrowetting, Nature Communications 2, 448",https://www.nature.com/articles/ncomms1454
+Atlas,"Ultra-broadband wireless rectification in TaIrTe₄ (2026), efficiency discussion and Supplementary Note 15",https://www.nature.com/articles/s41467-026-73394-5
+Atlas,"Kiselev et al. (2003), Microwave oscillations of a nanomagnet, Nature",https://www.nature.com/articles/nature01967
 Studies,"H01 · Kiziroglou et al. (2016), Fig. 1, describe an insulated store and dynamic harvesting. Cottrill et al. (2018) also tune thermal masses. Basic thermal lag and insulation are established.",https://doi.org/10.1088/1742-6596/773/1/012025
 Patents,H01 · CA3007212A1 describes thermal storage coupled to fluctuating heat. US11296271B2 also covers thermal resonator designs.,https://patents.google.com/patent/CA3007212A1/en
 Patents,H02 · WO2011086726A1 combines phase-related coil voltages in a vibration generator.,https://patents.google.com/patent/WO2011086726A1/en
@@ -86,5 +126,15 @@ Evidence,June 2026 Comment,https://doi.org/10.1103/6qlw-cjr2
 Evidence,authors’ Reply,https://doi.org/10.1103/fwtw-h9xd
 Evidence,"Faraday's 1832 Thames test, §§188–190",https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/Rarebook_treasures/QC503F211839_PDF/QC503F211839v1.pdf#page=66
 Evidence,"2022 double-coil study, Fig. 5",https://www.mdpi.com/2076-3417/12/3/1166
+Evidence,Ricoh’s specified test point,https://www.ricoh.com/technology/tech/066_dssc
 Evidence,Earth-rotation claim,https://doi.org/10.1103/PhysRevResearch.7.013285
+Evidence,Capacitive digital isolation,https://www.ti.com/lit/ds/symlink/iso6721-q1.pdf
+Evidence,double-layer cells,https://www.eaton.com/content/dam/eaton/products/electronic-components/resources/data-sheet/eaton-hv-supercapacitors-cylindrical-cells-data-sheet.pdf
+Evidence,integer quantum Hall resistance standard,https://www.nist.gov/news-events/news/2017/05/new-standard-resistance-standards
+Evidence,Josephson voltage standard,https://www.nist.gov/sri/standard-reference-instruments/sri-6000-series-programmable-josephson-voltage-standard-pjvs
+Evidence,Commercial multiturn encoders,https://www.posital.com/en/news-events/20mm-multiturn-magnetic-encoders
+Evidence,module announcement,https://www.ricoh.com/release/2021/0513_1
+Evidence,sensor application,https://www.ricoh.com/release/2021/0928_1
+Evidence,Health Canada on lasers,https://www.canada.ca/en/health-canada/services/health-risks-safety/radiation/everyday-things-emit-radiation/laser-products.html
+Evidence,Purdue on cryogens,https://www.purdue.edu/operations/ehs/liquid-nitrogen-safety/
 Evidence,Canadian Centre for Occupational Health and Safety · Electrical safety,https://www.ccohs.ca/oshanswers/safety_haz/electrical.html

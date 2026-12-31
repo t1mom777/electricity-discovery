@@ -1,0 +1,178 @@
+{
+  "criteria": [
+    {
+      "key": "evidence",
+      "label": "Evidence",
+      "question": "How firmly is the specific effect or improvement supported?",
+      "levels": [
+        "Proposed only",
+        "Calculation, analogue or inferred quantity",
+        "Reported signal with a serious attribution question",
+        "Direct, controlled device result",
+        "Established across implementations or used as a standard"
+      ]
+    },
+    {
+      "key": "bench",
+      "label": "Bench access",
+      "question": "How easy is a discriminating test of this mechanism?",
+      "levels": [
+        "Large facility or extreme environment",
+        "Specialist research lab",
+        "Special equipment or sample",
+        "Shop instruments and a dedicated fixture",
+        "Simple measurement with ordinary shop tools"
+      ]
+    },
+    {
+      "key": "cost",
+      "label": "Affordability",
+      "question": "What extra resources would the first meaningful test require?",
+      "levels": [
+        "Major facility or flight access",
+        "Bespoke device or specialist instrument",
+        "Specialty kit or hard-to-source component",
+        "Small module and simple fixtures",
+        "Common or low-cost passive parts"
+      ]
+    },
+    {
+      "key": "safety",
+      "label": "Safety",
+      "question": "How modest are the hazards for that test?",
+      "levels": [
+        "Remote, extreme or high-energy professional facility",
+        "Specialist controls",
+        "Significant containment or protection",
+        "Routine precautions for modest energy",
+        "Passive or enclosed low-energy example"
+      ]
+    },
+    {
+      "key": "market",
+      "label": "Commercial use",
+      "question": "How widely is the intended implementation in service?",
+      "levels": [
+        "Research question",
+        "Laboratory device",
+        "Pilot or early engineered implementation",
+        "Specialist products or deployed niche",
+        "Broad commercial use"
+      ]
+    },
+    {
+      "key": "scale",
+      "label": "Scalability",
+      "question": "Can the same service be replicated or expanded?",
+      "levels": [
+        "Singular apparatus or infrastructure",
+        "Major fabrication or environment barrier",
+        "Possible with substantial integration",
+        "Repeatable modular hardware",
+        "Routine volume manufacture or fleet deployment"
+      ]
+    },
+    {
+      "key": "novelty",
+      "label": "Novelty",
+      "question": "How far does the mechanism or proposed change depart from routine practice?",
+      "levels": [
+        "Conventional workhorse",
+        "Mature specialized method",
+        "Distinctive implementation of established physics",
+        "Active frontier in devices or control",
+        "Unusual collective state or highly exploratory mechanism"
+      ]
+    },
+    {
+      "key": "utility",
+      "label": "Practical value",
+      "question": "What advantage is apparent over an ordinary alternative for the named job?",
+      "levels": [
+        "No clear service advantage",
+        "Scientific probe or speculative benefit",
+        "Plausible but strong alternatives",
+        "Distinct niche benefit with constraints",
+        "Strong demonstrated advantage in a defined job"
+      ]
+    },
+    {
+      "key": "test",
+      "label": "Test clarity",
+      "question": "How cleanly could a control distinguish the effect or claimed benefit?",
+      "levels": [
+        "Attribution unresolved with present observables",
+        "Many coupled artifacts",
+        "Several corrections or difficult matched controls",
+        "Clear differential control with calibration",
+        "Direct null, calibrated load or quantitative invariant"
+      ]
+    }
+  ],
+  "profiles": [
+    {
+      "key": "balanced",
+      "label": "Balanced",
+      "weights": [
+        20,
+        10,
+        5,
+        10,
+        10,
+        10,
+        10,
+        15,
+        10
+      ],
+      "note": "A general comparison of research and engineering priorities. Roles differ, so filter by the job before choosing equipment."
+    },
+    {
+      "key": "shop",
+      "label": "Calibration shop",
+      "weights": [
+        10,
+        25,
+        20,
+        20,
+        0,
+        0,
+        0,
+        5,
+        20
+      ],
+      "note": "Prioritizes observable, low-hazard tests with existing shop instruments. A high score is not a purchase quote or permission to operate equipment."
+    },
+    {
+      "key": "deploy",
+      "label": "Deployment",
+      "weights": [
+        15,
+        0,
+        0,
+        5,
+        30,
+        25,
+        0,
+        25,
+        0
+      ],
+      "note": "Prioritizes deployed products, repeatable scale and a service advantage. It does not estimate revenue or project returns."
+    },
+    {
+      "key": "discovery",
+      "label": "Research opportunity",
+      "weights": [
+        10,
+        10,
+        0,
+        5,
+        0,
+        0,
+        40,
+        15,
+        20
+      ],
+      "note": "Favors unusual mechanisms with discriminating experiments. This is a research priority, not a probability of discovery."
+    }
+  ]
+}
