@@ -1,0 +1,28 @@
+# What makes a harvester worth installing?
+
+This is a qualitative ranking for useful service, in descending order of confidence in a practical near-term use. Priority goes to deployed hardware, a source available when needed, low maintenance, and a credible advantage over wiring or replacing batteries. No common efficiency ranking across different fuels is meaningful. Include the reader or base station when it is an incremental purchase. No full installed price or levelized generation cost has been verified.
+
+**Cost assumptions.** CAD before shipping, taxes, mounting or labour, checked 30 December 2026. The [Energizer data sheet](https://energizer.com/canada/wp-content/uploads/sites/4/2024/09/cr2032.pdf) gives 235 mAh at a specified discharge to 2 V and nominal 3 V, 198 mWh/g and 653 mWh/cm³. Use 0.705 Wh as nominal arithmetic only. At 100 µW it gives ~7,050 hours. Pulses, regulator efficiency, voltage limits, temperature, self-discharge and shelf life shorten that screen. [Canadian Tire](https://www.canadiantire.ca/en/pdp/energizer-coin-lithium-3v-battery-2032-2-pk-0651040p.html) listed a pair at $9.49. At that retail price the nominal energy alone costs ~$6.73/Wh. Keep loose coin cells out of the shop tests. Actual least-cost approved cells and service rates are unknown.
+
+**Decision equation.** Compare installed premium + service + external electricity against avoided visits × (cell + labour + travel) + avoided wiring, over the same service life and required uptime. For a five-year 100 µW job and a hypothetical $25 incremental visit, six avoided changes would cap the premium near $178.50 without discounting. With accessible existing DC, use the incremental wiring and conversion cost instead. An existing AC-fed 90% DC converter needs 111 µW incremental input for 100 µW before standby. A dedicated adapter's idle consumption can dominate. [BC Hydro’s residential flat rate](https://app.bchydro.com/accounts-billing/rates-energy-use/electricity-rates/residential-rates/flat.html) of 12.70 cents/kWh is an illustrative energy-only comparator, not an industrial tariff. Continuous 1 mW displaces only $0.00111 per year at that rate.
+
+**Other checks.** [Hitachi’s ScotRail case study](https://www.hitachirail.com/media/2sqjqcii/scotrail-1.pdf) supports vibration-powered monitoring as an application. [Powercast P2110B data sheet](https://www.powercastco.com/wp-content/uploads/2024/11/New-P2110B-Datasheet.pdf) and [DigiKey Canada part listing](https://www.digikey.ca/en/products/detail/powercast-corporation/P2110B/9385206) refer to one specific receiver. [Residential heat recovery experiments, 2024, Figs. 8–11](https://www.mdpi.com/1996-1073/17/11/2562) show load and airflow dependence. A [2025 heatsink-free model](https://www.mdpi.com/1996-1073/18/18/5003) includes transient electrothermal coupling. The CAD $6.95 cooler in E01 is a test coupon and has no established equivalence to an optimized generator.
+
+## Screening the ten proposed changes
+
+Each entry compares the same service. Absolute end-to-end efficiency, lifetime, delivered energy density and installed CAD cost are unknown for all ten proposed designs until a measured implementation exists. Do not substitute an adjacent device's rating. For an energy harvester, time-integrated output per volume must state the period and source duty.
+
+|Idea|Conventional control and useful metric|Dominant loss or heat|Complexity, risk and scale|Reason to continue|
+|---|---|---|---|---|
+|H01|Bare TEG, cell and existing DC. Net J/cycle and reports|Heat bypass, boost draw|Low dry fixture, moderate field integration|A falsifiable sign change before buying electronics|
+|H02|Two rectifiers and fixed AC wiring. µW at equal speed|Copper and switch drive|Low emulator, harder rotor isolation|Only if independent channels are impractical|
+|H03|Single tuned AC pickup plus storage. Worst dwell µW|Mechanical and dielectric damping|Special beams and guarded motion fixture|Reliability at two speeds, lower best mean|
+|H04|DC humidity sensor with balance reference. Flux error|Evaporation cooling and electrode chemistry|Low-cost coupons, contamination and wet isolation|An inexpensive flux indicator if calibration transfers|
+|H05|Original tubing and unsegmented DC stack. Net W/m²|Pump heat and ionic shunts|Easy hydraulic screen, complex chemical pilot|1.5× radius trades 56% lower line head for 5.06× inventory|
+|H06|Powered foil bridge. Detectable curvature at 1 Hz|Amplifier noise, leakage and drift|Special materials, fragile bonds|Localized bending rejection|
+|H07|Thermopile array. Equivalent flux noise|Magnet drive and thermal spreading|Special lab, field safety and costly films|Local heat flux with gradient rejection|
+|H08|Parallel DC, hybrid and passive label. Net J/read|RF mismatch and leaking stores|RF laboratory, no radiating test here|Conditional burst capture|
+|H09|Unsplit diode and stored daytime PV. Net J/m²/night|Optical and recombination losses|High-cost optics, extreme metrology|High-risk search for angular mismatch|
+|H10|Synchronous DC cycle and single gradients. Net J/cycle|Pumping, thermal leaks, fouling|Chemical lab only, valves and regeneration|Only at co-located waste streams|
+
+For H04, H06 and H07, measure sensitivity as local slope, blank RMS noise, drift per hour and recalibration interval on held-out samples. Report at identical bandwidth, temperature and mounting. Existing data do not establish any sensitivity or drift advantage. In H04 normalize flux RMS prediction error by RMS reference differential flux on nonzero trials. In H07 calibrate before reversal testing. Reject a metric improved solely by slower filtering.

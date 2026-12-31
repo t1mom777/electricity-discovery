@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Infrared astronomy → negative illumination",
+    "trail": "Li et al. (2020), ref. 37, leads to Ono et al. (2019). An infrared diode emits more photons to a cold sky than it receives. Electrical output draws on heat from its surroundings. Sky transparency and nonradiative loss limit conversion. Ref. 36 uses a different mechanism, a cooled plate and a thermoelectric module.",
+    "url": "https://www.nature.com/articles/s41377-020-0296-x",
+    "second": "https://doi.org/10.1063/1.5089783"
+  },
+  {
+    "name": "Wearable sensing → bubble-driven capacitance",
+    "trail": "Tasneem et al. (2022), ref. 25, leads to Hsu et al. (2015). Expanding and collapsing bubbles change wetted electrode area and move charge. Count gas supply work, electrical bias and leakage before interpreting power per electrode area.",
+    "url": "https://www.nature.com/articles/s41598-022-07631-4",
+    "second": "https://www.nature.com/articles/srep16537"
+  },
+  {
+    "name": "Ultrasound → wood-templated ceramics",
+    "trail": "Wang et al. (2024), ref. 38, leads to Hong et al. (2021). Aligned ceramic paths copied from wood convert incident sound to charge. An external transmitter supplies energy. This suggests links through enclosing barriers, with coupling and attenuation measured for each material. No medical use is proposed.",
+    "url": "https://www.nature.com/articles/s41467-024-48250-z",
+    "second": "https://doi.org/10.1039/D1EE02353E"
+  },
+  {
+    "name": "Optical simulation → the original Hall measurement",
+    "trail": "Zilberberg et al. (2018), ref. 1, points to von Klitzing, Dorda and Pepper (1980). The historical experiment measured quantized Hall resistance in a silicon electron layer. The later photonic system emulates topological transport with optical boundary modes, distinct from current in a Hall bar.",
+    "url": "https://www.nature.com/articles/nature25011",
+    "second": "https://doi.org/10.1103/PhysRevLett.45.494"
+  },
+  {
+    "name": "Cold atoms → transport quantization and its limits",
+    "trail": "Walter et al. (2023), ref. 2, traces the pump to Thouless (1983). Its ideal integer result assumes filled bands, adiabatic evolution and an infinite periodic system. The interacting experiment tests where that protection can break down.",
+    "url": "https://www.nature.com/articles/s41567-023-02145-w",
+    "second": "https://doi.org/10.1103/PhysRevB.27.6083"
+  }
+]

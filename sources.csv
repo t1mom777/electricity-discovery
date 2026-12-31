@@ -1,0 +1,90 @@
+﻿group,reference,url
+Atlas,"Wang et al. (2014), Operando X-ray microscopy, Figs. 2–4",https://www.nature.com/articles/ncomms5570
+Atlas,"Ji et al. (2024), Proton conduction through titania, Figs. 2–4",https://www.nature.com/articles/s41467-024-54544-z
+Atlas,"van ’t Erve et al. (2015), Spin transport in silicon, Figs. 4–5",https://www.nature.com/articles/ncomms8541
+Atlas,"Patel et al. (2019), Nb–Ti joints, Fig. 5 & Table 2",https://www.nature.com/articles/s41598-019-50549-7
+Atlas,"Bartlett & Corle (1985), Measuring Maxwell’s displacement current, abstract",https://doi.org/10.1103/PhysRevLett.55.59
+Atlas,"Nakajima et al. (2016), Topological Thouless pumping, Figs. 2–4",https://www.nature.com/articles/nphys3622
+Atlas,"Lohse et al. (2018), Exploring 4D quantum Hall physics, Figs. 1–4",https://www.nature.com/articles/nature25000
+Atlas,"Ellison et al. (2012), Rotating spokes in a Hall thruster, abstract",https://doi.org/10.1063/1.3671920
+Atlas,"Gomes et al. (2023), Chaotic hysteresis in Chua’s circuit, abstract",https://doi.org/10.1016/j.chaos.2022.112927
+Atlas,"Mark et al. (2019), Electrokinetics in microchannels, Figs. 3–4",https://www.nature.com/articles/s41598-019-56716-0
+Atlas,"Liu et al. (2020), Electricity from humidity, Figs. 1–4",https://www.nature.com/articles/s41586-020-2010-9
+Atlas,"Moreno et al. (2018), Upscaling reverse electrodialysis, Figs. 2–4",https://pmc.ncbi.nlm.nih.gov/articles/PMC6146319/
+Atlas,"Waske et al. (online 2018), Thermomagnetic flux reversal, Figs. 3–6",https://www.nature.com/articles/s41560-018-0306-x
+Atlas,"Das et al. (2019), Flexoelectricity and tunnelling, Figs. 1–4",https://www.nature.com/articles/s41467-019-08462-0
+Atlas,"Zi et al. (2015), Triboelectric performance metrics, Fig. 2 & Table 2",https://www.nature.com/articles/ncomms9376
+Atlas,"Sun et al. (2023), Bismuth telluride module, Fig. 5",https://www.nature.com/articles/s41467-023-43879-8
+Atlas,"Tang et al. (2016), PZT microgenerator, Figs. 5–7",https://www.nature.com/articles/srep38798
+Atlas,"Rolo et al. (2024), Adaptive rotational induction, Figs. 5, 8–9",https://www.nature.com/articles/s44172-024-00249-6
+Atlas,"Assimonis et al. (2018), Small rectenna, Figs. 11–15",https://www.nature.com/articles/s41598-018-33388-w
+Atlas,"Ono et al. (2019), Sky-facing infrared diode, Eq. 1 and Fig. 3a–b",https://doi.org/10.1063/1.5089783
+Studies,"H01 · Kiziroglou et al. (2016), Fig. 1, describe an insulated store and dynamic harvesting. Cottrill et al. (2018) also tune thermal masses. Basic thermal lag and insulation are established.",https://doi.org/10.1088/1742-6596/773/1/012025
+Patents,H01 · CA3007212A1 describes thermal storage coupled to fluctuating heat. US11296271B2 also covers thermal resonator designs.,https://patents.google.com/patent/CA3007212A1/en
+Patents,H02 · WO2011086726A1 combines phase-related coil voltages in a vibration generator.,https://patents.google.com/patent/WO2011086726A1/en
+Studies,H03 · The 2017 mass-tip array study (Figs. 13–15) measured bandwidth and guaranteed power for offset resonances and separate rectifiers.,https://www.mdpi.com/2076-3417/7/12/1324
+Patents,H03 · US20040075363A1 describes piezoelectric members with different resonances.,https://patents.google.com/patent/US20040075363A1/en
+Studies,"H04 · Xue et al. (2017) reported an evaporating carbon generator. Zheng et al. (2023, doi 10.1007/s12274-023-5881-x) showed that reactive electrodes strongly distort readings on paper devices.",https://www.nature.com/articles/nnano.2016.300
+Patents,H04 · CN112187108A covers carbon-black capillary generators and flow control by pore structure.,https://patents.google.com/patent/CN112187108A/en
+Studies,"H05 · Volpe et al. (2026, Fig. 2 and §3.2) tested a segmented stack with a shared rinse path and found interaction between segments. The simple tube law is established fluid mechanics.",https://doi.org/10.1016/j.seppur.2025.135857
+Patents,H05 · WO2012078786A2 addresses the trade-off between electrolyte shunt current and pressure loss in flow batteries.,https://patents.google.com/patent/WO2012078786A2/en
+Studies,H06 · Yan et al. (2013) measured flexoelectric curvature in four-point bending at 0.5–3 Hz and identified bond thickness as critical.,https://doi.org/10.1088/0964-1726/22/8/085016
+Patents,H06 · FR3148476A1 describes a flexible device for direct curvature measurement using flexoelectricity.,https://patents.google.com/patent/FR3148476A1/en
+Studies,"H07 · Kirihara et al. (2016, Fig. 2d) measured field-dependent voltages on a flexible longitudinal spin Seebeck heat-flow sheet at several heat fluxes.",https://pmc.ncbi.nlm.nih.gov/articles/PMC4791552/
+Patents,H07 · JP2016080394A describes a magnetized heat-flow sensor with two electromotive elements.,https://patents.google.com/patent/JP2016080394A/en
+Studies,"H08 · Wang et al. (2023, Figs. 9–10) balanced orthogonal polarization channels using a hybrid coupler ahead of the rectifiers.",https://www.mdpi.com/2072-666X/14/5/1071
+Patents,"H08 · US7956572B2 describes controlled series and parallel combining of rectennas, including adaptation to received power.",https://patents.google.com/patent/US7956572B2/en
+Patents,H09 · US20190044470A1 describes thermoradiative cells paired with photovoltaic structures on high-altitude platforms.,https://patents.google.com/patent/US20190044470A1/en
+Studies,H10 · Kim et al. (2022) demonstrated continuous heat-assisted capacitive mixing with flowable electrodes. Their four-reactor system already combined salinity and heat.,https://scholar.gist.ac.kr/handle/local/10914
+Patents,H10 · US8945738B2 describes electrical charging and discharging with solutions of different ionic concentrations.,https://patents.google.com/patent/US8945738B2/en
+Engineering,"EnOcean ECO 260, November 2025, feature table",https://www.enocean.com/wp-content/uploads/downloads-produkte/en/products/enocean_modules/ECO-260/ECO_260_Datasheet_Datasheet_Nov2025.pdf
+Engineering,"Analog Devices harvesting FAQ, 2014, output and sizing examples",https://www.analog.com/en/resources/technical-articles/2017/09/14/04/06/frequently-asked-questions-thermoelectric-energy-harvesting-with-the-ltc3108-ltc3109.html
+Engineering,"ReVibe Model Q sheet, p. 2, conflicting frequency labels",https://revibeenergy.com/wp-content/uploads/2020/03/ReVibeEnergy_modelQ_datasheet.pdf
+Engineering,"Simões et al., Chemical Engineering Journal 2022, Figs. 3–4",https://ris.utwente.nl/ws/portalfiles/portal/294433493/1_s2.0_S1385894722038955_main.pdf
+Trails,Infrared astronomy → negative illumination,https://www.nature.com/articles/s41377-020-0296-x
+Trails,Wearable sensing → bubble-driven capacitance,https://www.nature.com/articles/s41598-022-07631-4
+Trails,"Tasneem et al. (2022), ref. 25, leads to Hsu et al. (2015). Expanding and collapsing bubbles change wetted electrode area and move charge. Count gas supply work, electrical bias and leakage before interpreting power per electrode area.",https://www.nature.com/articles/srep16537
+Trails,Ultrasound → wood-templated ceramics,https://www.nature.com/articles/s41467-024-48250-z
+Trails,"Wang et al. (2024), ref. 38, leads to Hong et al. (2021). Aligned ceramic paths copied from wood convert incident sound to charge. An external transmitter supplies energy. This suggests links through enclosing barriers, with coupling and attenuation measured for each material. No medical use is proposed.",https://doi.org/10.1039/D1EE02353E
+Trails,Optical simulation → the original Hall measurement,https://www.nature.com/articles/nature25011
+Trails,"Zilberberg et al. (2018), ref. 1, points to von Klitzing, Dorda and Pepper (1980). The historical experiment measured quantized Hall resistance in a silicon electron layer. The later photonic system emulates topological transport with optical boundary modes, distinct from current in a Hall bar.",https://doi.org/10.1103/PhysRevLett.45.494
+Trails,Cold atoms → transport quantization and its limits,https://www.nature.com/articles/s41567-023-02145-w
+Trails,"Walter et al. (2023), ref. 2, traces the pump to Thouless (1983). Its ideal integer result assumes filled bands, adiabatic evolution and an infinite periodic system. The interacting experiment tests where that protection can break down.",https://doi.org/10.1103/PhysRevB.27.6083
+Evidence,constantterm/gln,https://github.com/constantterm/gln
+Evidence,Challenge.lean entry point,https://github.com/constantterm/gln/blob/main/Challenge.lean
+Evidence,"Nakajima et al., 2016",https://doi.org/10.1038/nphys3622
+Evidence,NIST TN 1297,https://www.nist.gov/pml/nist-technical-note-1297
+Evidence,"TEC1-12706 model note, pp. 1–3",https://uamper.com/products/datasheet/TEC1-12706_ap_noter.pdf
+Evidence,Apertet et al.,https://arxiv.org/pdf/1108.6164
+Evidence,"Kiziroglou et al. 2016, Fig. 1",https://www.imperial.ac.uk/media/imperial-college/faculty-of-engineering/electrical-and-electronic-engineering/public/optical-and-semiconductor-devices/pubs/2016_KiziroglouPowerMEMS.pdf
+Evidence,"Cottrill et al. 2018, Fig. 3",https://www.nature.com/articles/s41467-018-03029-x
+Evidence,US11296271B2,https://patents.google.com/patent/US11296271B2/en
+Evidence,LTC3109 data sheet,https://www.analog.com/media/en/technical-documentation/data-sheets/3109fb.pdf
+Evidence,"Roundy & Takahashi 2013, Fig. 3",https://iss.flame.coe.utah.edu/wp-content/uploads/sites/103/2015/01/Roundy-Takahashi-2013-A-Planar-Electromagnetic-Energy-Harvesting-Transducer-Using-a-Multi-pole-Magnetic-Plate.pdf
+Evidence,linear power limits,https://doi.org/10.1088/1361-665X/aabf4a
+Evidence,"Ono et al. 2019, Eq. 1 and Fig. 3",https://energyzhao.github.io/pdf/NI%20Experiment.pdf
+Evidence,"atmospheric limitations, 2024",https://doi.org/10.1016/j.isci.2024.111346
+Evidence,Energizer data sheet,https://energizer.com/canada/wp-content/uploads/sites/4/2024/09/cr2032.pdf
+Evidence,Canadian Tire,https://www.canadiantire.ca/en/pdp/energizer-coin-lithium-3v-battery-2032-2-pk-0651040p.html
+Evidence,BC Hydro’s residential flat rate,https://app.bchydro.com/accounts-billing/rates-energy-use/electricity-rates/residential-rates/flat.html
+Evidence,Hitachi’s ScotRail case study,https://www.hitachirail.com/media/2sqjqcii/scotrail-1.pdf
+Evidence,Powercast P2110B data sheet,https://www.powercastco.com/wp-content/uploads/2024/11/New-P2110B-Datasheet.pdf
+Evidence,DigiKey Canada part listing,https://www.digikey.ca/en/products/detail/powercast-corporation/P2110B/9385206
+Evidence,"Residential heat recovery experiments, 2024, Figs. 8–11",https://www.mdpi.com/1996-1073/17/11/2562
+Evidence,2025 heatsink-free model,https://www.mdpi.com/1996-1073/18/18/5003
+Evidence,TEC1-12706 listed at $6.95 CAD,https://store.qkits.com/electronics/pre-built-modules/tec1-12706-14-4v-50w-thermoelectric-cooler-peltier.html
+Evidence,"Faraday’s ring, Royal Institution, 1831",https://www.rigb.org/explore-science/explore/collection/michael-faradays-ring-coil-apparatus
+Evidence,Tektronix floating measurements,https://www.tek.com/en/datasheet/floating-measurements-selection-guide
+Evidence,"Poiseuille law, OpenStax §12.4",https://openstax.org/books/college-physics-2e/pages/12-4-viscosity-and-laminar-flow-poiseuilles-law
+Evidence,"Conductivity and polarization, Analog Devices CN0411",https://www.analog.com/media/en/reference-design-documentation/reference-designs/cn0411.pdf
+Evidence,"Komazaki et al. (2025), §3.3 and Fig. 6",https://advanced.onlinelibrary.wiley.com/doi/full/10.1002/aesr.202400342
+Evidence,"Zheng et al. (2023), abstract",https://www.sciopen.com/article/10.1007/s12274-023-5881-x
+Evidence,Chyba and Hand (2016),https://doi.org/10.1103/PhysRevApplied.6.014017
+Evidence,"Chyba, Hand and Chyba (2025), §§V–VII, Figs. 3–7",https://journals.aps.org/prresearch/pdf/10.1103/PhysRevResearch.7.013285
+Evidence,"Veltkamp and Wijngaarden (2018), abstract",https://doi.org/10.1103/PhysRevApplied.10.054023
+Evidence,June 2026 Comment,https://doi.org/10.1103/6qlw-cjr2
+Evidence,authors’ Reply,https://doi.org/10.1103/fwtw-h9xd
+Evidence,"Faraday's 1832 Thames test, §§188–190",https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/Rarebook_treasures/QC503F211839_PDF/QC503F211839v1.pdf#page=66
+Evidence,"2022 double-coil study, Fig. 5",https://www.mdpi.com/2076-3417/12/3/1166
+Evidence,Earth-rotation claim,https://doi.org/10.1103/PhysRevResearch.7.013285
+Evidence,Canadian Centre for Occupational Health and Safety · Electrical safety,https://www.ccohs.ca/oshanswers/safety_haz/electrical.html
